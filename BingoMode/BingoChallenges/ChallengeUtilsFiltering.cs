@@ -499,7 +499,7 @@ namespace BingoMode.BingoChallenges
                 (slug, mode, baseList) =>
                 {
                     string[] watcherItems = { "Boomerang", "GraffitiBomb", "FireSpriteLarva" };
-                    string[] mscItems = { "GooieDuck", "LillyPuck", "DandelionPeach" };
+                    string[] mscItems = { "GooieDuck", "LillyPuck", "DandelionPeach", "GlowWeed" };
                     string[] hunterForbid = { "KarmaFlower" };
                     SlugName tempSlug = (mode == BingoModifier.WatcherMode) ? watchername : slug;
 

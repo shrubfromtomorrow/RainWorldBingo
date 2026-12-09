@@ -143,6 +143,7 @@ namespace BingoMode.BingoChallenges
             "HellSpear" => 3,
             "AltSkyWhale" => 1,
             "ProtoLizard" => 2,
+            "ScavKingMask" => 2,
             _ => 0
         };
 
@@ -154,6 +155,7 @@ namespace BingoMode.BingoChallenges
             "HellSpear" => "Spear",
             "AltSkyWhale" => "SkyWhale",
             "ProtoLizard" => "IndigoLizard",
+            "ScavKingMask" => "VultureMask",
             _ => thing
         };
 

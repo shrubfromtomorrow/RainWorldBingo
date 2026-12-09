@@ -143,6 +143,16 @@ namespace BingoMode.BingoChallenges
             return false;
         }
 
+        public bool Specials(AbstractPhysicalObject apo)
+        {
+            if (target.Value == "ScavKingMask" && apo is VultureMask.AbstractVultureMask vm)
+            {
+                if (vm.scavKing) return true;
+                return false;
+            }
+            return apo.type.value == target.Value;
+        }
+
         public override void Update()
         {
             base.Update();
@@ -154,7 +164,7 @@ namespace BingoMode.BingoChallenges
                     int count = 0;
                     for (int j = 0; j < this.game.Players[i].realizedCreature.room.updateList.Count; j++)
                     {
-                        if (this.game.Players[i].realizedCreature.room.updateList[j] is PhysicalObject p && p.abstractPhysicalObject.type.value == target.Value)
+                        if (this.game.Players[i].realizedCreature.room.updateList[j] is PhysicalObject p && Specials(p.abstractPhysicalObject))
                         {
                             if (!ItemInLocation(p.abstractPhysicalObject))
                             {
